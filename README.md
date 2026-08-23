@@ -9,7 +9,7 @@
   - Growing expertise in Data Engineering and expanding knowledge in advanced data processing solutions.
   - Developing skills in DevOps practices, automation, and CI/CD pipelines.
 - 📫 Contact
-  - 💼 [*LinkedIn*](https://www.linkedin.com/in/lucjankonopka/)
+  - 💼 [*LinkedIn*](https://www.linkedin.com/in/suhaskolhe1/)
   - 😎 [*Portfolio*](https://suhaskolhe1.github.io/)
   - 🏆 [*Certifications*](https://www.credential.net/profile/suhaskolhe1/wallet)
   - 📂 Check out my projects here on GitHub!

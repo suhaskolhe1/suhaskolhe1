@@ -11,6 +11,5 @@
 - 📫 Contact
   - 💼 [*LinkedIn*](https://www.linkedin.com/in/lucjankonopka/)
   - 😎 [*Portfolio*](https://suhaskolhe1.github.io/)
+  - 🏆 [*Certifications*](https://www.credential.net/profile/suhaskolhe1/wallet)
   - 📂 Check out my projects here on GitHub!
-#
-
